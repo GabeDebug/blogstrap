@@ -6,8 +6,7 @@ class ArticlesController < ApplicationController
     # se eu não passa o article no controller ele não vai
   end
 
-  def show
-  end
+  def show; end
 
   def new
     @article = Article.new
@@ -23,15 +22,16 @@ class ArticlesController < ApplicationController
     end
   end
 
-  def edit
-  end
+  def edit; end
 
   def update
+
     if @article.update(article_params)
       redirect_to @article
     else
       render :edit
     end
+    
   end
 
   def destroy

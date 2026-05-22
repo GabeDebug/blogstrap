@@ -2,6 +2,6 @@
 <p> <%= @article.body %></p>
 
 <%= link_to "Edit", edit_article_path(@article) %>
-<%= button_to "Destroy" , article_path(@article), method: :delete %>
-<!-- a partir do rails 7 o link para delete não funciona mais -->   
-<%= link_to "Volta", root_path %>
+<%= button_to "Destroy", article_path(@article), method: :delete %>
+<!-- a partir do rails 7 o link para delete não funciona mais -->  
+<%= link_to "Volta", root_path %>z
